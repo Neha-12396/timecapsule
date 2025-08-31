@@ -1,0 +1,42 @@
+{
+  "name": "time-capsule-backend",
+  "version": "1.0.0",
+  "description": "Backend for AI-Powered Time Capsule Scheduler",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "time-capsule",
+    "ai",
+    "scheduler",
+    "express",
+    "mongodb"
+  ],
+  "author": "Time Capsule Team",
+  "license": "MIT",
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.5",
+    "axios": "^1.5.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.8.7",
+    "node-cron": "^3.0.2",
+    "nodemailer": "^6.9.4",
+    "openai": "^4.20.1",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.1.4"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
